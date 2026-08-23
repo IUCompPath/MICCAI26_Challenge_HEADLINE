@@ -1,12 +1,12 @@
-# Findings-Aware Head CT Report Generation - MICCAI 2026 HEADLINE Challenge
+﻿# Findings-Aware Head CT Report Generation - MICCAI 2026 HEADLINE Challenge
 
 Findings-aware retrieval and reinforcement-tuned generation for free-text
 reporting of non-contrast head CT.
 
-**Team IUCompPath** — Sanket Kachole, Spyridon Bakas (Division of Computational
-Pathology, Indiana University School of Medicine). Contact: skachole@iu.edu.
+**Team IUCompPath** â€” Sanket Kachole, Spyridon Bakas (Division of Computational
+Pathology, Indiana University School of Medicine). Contact: Spyridon Bakas (spbakas@iu.edu).
 
-Challenge: <https://headline26.grand-challenge.org/> · Data: <https://headline.ccibonn.ai>
+Challenge: <https://headline26.grand-challenge.org/> Â· Data: <https://headline.ccibonn.ai>
 
 ---
 
@@ -41,7 +41,7 @@ network access).
 
 ## 2. Usage paths
 
-### Path A — Inference from released weights (no training)
+### Path A â€” Inference from released weights (no training)
 
 Download the weight bundle from Zenodo (Section 4), extract it into `./model`,
 then build and run the container. This reproduces the submitted system.
@@ -53,10 +53,10 @@ then build and run the container. This reproduces the submitted system.
 ```
 
 `inference.py` reads the stacked 4D volumes from `/input`, runs
-CNN → retrieve top-80 → add one generated report → BERTScore consensus, and
+CNN â†’ retrieve top-80 â†’ add one generated report â†’ BERTScore consensus, and
 writes `/output/radiology-text-reports.json`.
 
-### Path B — Train from scratch
+### Path B â€” Train from scratch
 
 Run in order. Paths are `argparse` defaults and should be overridden per environment.
 
@@ -65,7 +65,7 @@ Run in order. Paths are `argparse` defaults and should be overridden per environ
 python scripts/01_inventory_training_data.py
 python scripts/02_build_master_index_and_split.py
 
-# preprocess volumes + mine findings labels        (see note — HPC scripts)
+# preprocess volumes + mine findings labels        (see note â€” HPC scripts)
 #   -> headline_preprocessed/volumes/*.npz
 #   -> findings label columns in outputs/reports_mining/master_index_clean.csv
 
@@ -92,10 +92,10 @@ python scripts/28_build_official_submission.py
 ```
 
 Scores are computed with `scripts/headline_metric.py`, a local copy of the
-official Stage-1 metric (0.70 × BERTScore-F1 + 0.30 × mean(METEOR, ROUGE-L,
+official Stage-1 metric (0.70 Ã— BERTScore-F1 + 0.30 Ã— mean(METEOR, ROUGE-L,
 BLEU-4)).
 
-> **Note — two preprocessing scripts are not included.** Volume windowing/
+> **Note â€” two preprocessing scripts are not included.** Volume windowing/
 > resampling and findings-label mining were run on HPC; they produce
 > `headline_preprocessed/volumes/*.npz` and the label columns in
 > `master_index_clean.csv`. Path A does not need them (the released bundle
@@ -114,7 +114,7 @@ Root:
 | `inference.py` | Container entry point (retrieve + generate) |
 | `do_build.sh` / `do_save.sh` / `do_test_run.sh` | Build, package, test the container |
 
-`scripts/` — the reproduction pipeline:
+`scripts/` â€” the reproduction pipeline:
 
 | File | Purpose |
 |---|---|
@@ -142,13 +142,13 @@ reproduce the main result.
 
 ## 4. Model weights (Zenodo)
 
-**DOI: _to be added once the deposit is published_**
+**DOI: [10.5281/zenodo.22065512](https://doi.org/10.5281/zenodo.22065512)**
 
 Bundle (~4.6 GB): `findings_cnn.pt`, `projector.pt`, `vlm/` (merged fp16 Qwen +
 LoRA), `roberta-large/` (offline BERTScore).
 
 > The retrieval pool of report text (`train_reports.json`, 16,468 reports) is
-> **not** distributed — redistributing it would breach the data use agreement.
+> **not** distributed â€” redistributing it would breach the data use agreement.
 > It must be rebuilt from a separately obtained, licensed copy of the training
 > data with `scripts/30_build_model_bundle.py`.
 
