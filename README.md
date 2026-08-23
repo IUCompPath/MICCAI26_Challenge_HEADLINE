@@ -3,7 +3,7 @@
 Findings-aware retrieval and reinforcement-tuned generation for free-text
 reporting of non-contrast head CT.
 
-**Team IUCompPath** â€” Sanket Kachole, Spyridon Bakas (Division of Computational
+**Team IUCompPath** - Sanket Kachole, Spyridon Bakas (Division of Computational
 Pathology, Indiana University School of Medicine). Contact: Spyridon Bakas (spbakas@iu.edu).
 
 Challenge: <https://headline26.grand-challenge.org/> Â· Data: <https://headline.ccibonn.ai>
