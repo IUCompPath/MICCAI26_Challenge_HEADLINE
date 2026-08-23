@@ -6,7 +6,7 @@ reporting of non-contrast head CT.
 **Team IUCompPath** - Sanket Kachole, Spyridon Bakas (Division of Computational
 Pathology, Indiana University School of Medicine). Contact: Spyridon Bakas (spbakas@iu.edu).
 
-Challenge: <https://headline26.grand-challenge.org/> Â· Data: <https://headline.ccibonn.ai>
+Challenge: <https://headline26.grand-challenge.org/> · Data: <https://headline.ccibonn.ai>
 
 ---
 
