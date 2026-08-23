@@ -20,8 +20,7 @@ GRPO against the challenge metric. The generated report is added to the
 retrieved pool and the most central candidate is selected by BERTScore
 consensus. Full description in the paper.
 
-Official validation: **0.2400** (retrieval-only, 500 studies, 4th at
-submission). Best internal ensemble: **0.2248**. Test-phase results pending.
+Official validation: a composite score of **0.2400** (retrieval-only, 500 studies), comprising a BERTScore of 0.2634, ROUGE-L of 0.2800, METEOR of 0.1697, and BLEU-4 of 0.1064.
 
 ---
 
