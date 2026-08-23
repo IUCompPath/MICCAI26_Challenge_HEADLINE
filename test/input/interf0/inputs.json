@@ -1,0 +1,26 @@
+[
+    {
+        "socket": {"slug": "stacked-head-non-contrast-ct-bone-reconstruction", "relative_path": "images/stacked-head-non-contrast-ct-bone-recon"},
+        "file": null,
+        "image": {"name": "batch0091__bone.mha"},
+        "value": null
+    },
+    {
+        "socket": {"slug": "stacked-head-non-contrast-ct-soft-tissue-reconstru", "relative_path": "images/stacked-head-non-contrast-ct-soft-tissue-recon"},
+        "file": null,
+        "image": {"name": "batch0091__soft.mha"},
+        "value": null
+    },
+    {
+        "socket": {"slug": "stacked-head-non-contrast-ct-bone-reconstruction-v", "relative_path": "stacked-head-non-contrast-ct-bone-reconstruction-volume-geometry.json"},
+        "file": null,
+        "image": null,
+        "value": null
+    },
+    {
+        "socket": {"slug": "stacked-head-non-contrast-ct-soft-tissue-reconst-2", "relative_path": "stacked-head-non-contrast-ct-soft-tissue-reconstruction-volume-geometry.json"},
+        "file": null,
+        "image": null,
+        "value": null
+    }
+]

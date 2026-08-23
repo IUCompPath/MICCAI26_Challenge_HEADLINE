@@ -1,0 +1,39 @@
+# Local test forward-pass output (written by do_test_run.sh)
+test/output/
+
+# Saved algorithm images (written by do_save.sh)
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# Model bundles
+model_bundle/
+vlm_bundle/
+vlm_bundle_grpo/
+*.tar
+*.pt
+*.pth
+*.safetensors
+
+# Preprocessed data and run outputs
+headline_preprocessed/
+headline_val_preprocessed/
+outputs/
+test/input/interf0/images/
+
+# Scratch scripts
+_tmp_show.py
+cmp_arr.py
+cmp_prep.py
+fix59.py
+make_resume.py
+show_gen.py

@@ -1,0 +1,33 @@
+# Dependencies for the HEADLINE26 inference container and the training pipeline.
+#
+# ── CUDA / driver compatibility on Grand Challenge ────────────────────────────
+# The Grand Challenge runtime provides NVIDIA driver 535 and CUDA 12.0
+# (https://grand-challenge.org/documentation/runtime-environment/).
+# The cu121 wheels below run on driver 535. Base image is python:3.10-slim.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.4.0+cu121
+torchvision==0.19.0+cu121
+
+# ── Image I/O and preprocessing ───────────────────────────────────────────────
+numpy<2.0
+scipy
+SimpleITK==2.5.5
+
+# ── Language model and adapters ───────────────────────────────────────────────
+transformers==4.44.2
+peft
+sentencepiece
+accelerate
+safetensors
+
+# ── Metric (BERTScore + lexical metrics) ──────────────────────────────────────
+bert-score
+rouge-score
+nltk
+
+# ── Data handling and label mining (training only) ────────────────────────────
+pandas
+
+# ── Retrieval baselines (training/ablation only, not needed by the container) ─
+# sentence-transformers
+# monai            # SwinUNETR features, Table 2 baseline row
