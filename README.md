@@ -39,7 +39,7 @@ network access).
 
 ---
 
-## 2. Choose a path
+## 2. Usage paths
 
 ### Path A — Inference from released weights (no training)
 
@@ -58,7 +58,7 @@ writes `/output/radiology-text-reports.json`.
 
 ### Path B — Train from scratch
 
-Run in order. Paths are `argparse` defaults; override for your environment.
+Run in order. Paths are `argparse` defaults and should be overridden per environment.
 
 ```bash
 # index the corpus and make the patient-level split
@@ -105,7 +105,7 @@ BLEU-4)).
 
 ---
 
-## 3. Scripts you run
+## 3. Script reference
 
 Root:
 
@@ -149,8 +149,8 @@ LoRA), `roberta-large/` (offline BERTScore).
 
 > The retrieval pool of report text (`train_reports.json`, 16,468 reports) is
 > **not** distributed — redistributing it would breach the data use agreement.
-> Rebuild it from your own licensed copy of the training data with
-> `scripts/30_build_model_bundle.py`.
+> It must be rebuilt from a separately obtained, licensed copy of the training
+> data with `scripts/30_build_model_bundle.py`.
 
 ---
 
